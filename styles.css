@@ -2465,8 +2465,21 @@ button {
 }
 
 @media (max-width: 768px) {
+  :root {
+    --edge: 10px;
+  }
+
   body {
     padding-bottom: 76px;
+  }
+
+  .mobile-menu {
+    padding: 16px 10px 24px;
+  }
+
+  .mobile-sticky-bar {
+    left: 10px;
+    right: 10px;
   }
 
   .announcement-bar__inner {
@@ -2842,13 +2855,13 @@ button {
 
   .reviews-track {
     animation: none !important;
-    padding: 8px 20px 20px;
-    gap: 14px;
+    padding: 8px 10px 20px;
+    gap: 12px;
   }
 
   .review-card {
-    width: calc(100vw - 56px);
-    max-width: 340px;
+    width: calc(100vw - 36px);
+    max-width: 350px;
     height: 260px;
     scroll-snap-align: center;
   }
