@@ -2823,6 +2823,7 @@ button {
   .portfolio-split {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 18px;
   }
 
@@ -2830,7 +2831,7 @@ button {
     display: contents;
   }
 
-  .portfolio-split__info > .section-title { order: 1; }
+  .portfolio-split__info > .section-title { order: 1; text-align: left; }
   .portfolio-meta { order: 2; }
   .portfolio-split__info > .btn { order: 3; align-self: flex-start; }
   .portfolio-split__stage { order: 4; width: 100%; }
