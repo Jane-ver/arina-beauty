@@ -2475,6 +2475,11 @@ button {
     --edge: 10px;
   }
 
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
   body {
     padding-bottom: 76px;
   }
