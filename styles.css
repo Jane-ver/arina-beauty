@@ -887,12 +887,13 @@ button {
 
 .quote-section__text {
   margin: 0;
-  max-width: 960px;
+  max-width: 1040px;
   font-family: var(--font-display);
-  font-size: clamp(22px, 3.4vw, 49px);
-  line-height: 1.09;
+  font-size: clamp(22px, 3.05vw, 44px);
+  line-height: 1.12;
   text-transform: uppercase;
   text-align: center;
+  text-wrap: balance;
   color: var(--ink);
 }
 
