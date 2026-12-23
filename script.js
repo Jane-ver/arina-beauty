@@ -39,27 +39,31 @@ function applyTypographicOrphans(root = document.body) {
 const header = document.querySelector('.header');
 const burgerBtn = document.getElementById('burgerBtn');
 const mobileMenu = document.getElementById('mobileMenu');
+const mobileMenuBackdrop = document.getElementById('mobileMenuBackdrop');
 
 window.addEventListener('scroll', () => {
   header?.classList.toggle('is-scrolled', window.scrollY > 12);
 }, { passive: true });
 
+function setMobileMenuOpen(open) {
+  mobileMenu?.classList.toggle('is-open', open);
+  mobileMenuBackdrop?.classList.toggle('is-open', open);
+  burgerBtn?.classList.toggle('is-open', open);
+  burgerBtn?.setAttribute('aria-expanded', String(open));
+  burgerBtn?.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  mobileMenu?.setAttribute('aria-hidden', String(!open));
+  mobileMenuBackdrop?.setAttribute('aria-hidden', String(!open));
+}
+
 burgerBtn?.addEventListener('click', () => {
-  const open = mobileMenu.classList.toggle('is-open');
-  burgerBtn.classList.toggle('is-open', open);
-  burgerBtn.setAttribute('aria-expanded', String(open));
-  burgerBtn.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
-  mobileMenu.setAttribute('aria-hidden', String(!open));
+  const open = !mobileMenu?.classList.contains('is-open');
+  setMobileMenuOpen(open);
 });
 
+mobileMenuBackdrop?.addEventListener('click', () => setMobileMenuOpen(false));
+
 mobileMenu?.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    mobileMenu.classList.remove('is-open');
-    burgerBtn.classList.remove('is-open');
-    burgerBtn.setAttribute('aria-expanded', 'false');
-    burgerBtn.setAttribute('aria-label', 'Открыть меню');
-    mobileMenu.setAttribute('aria-hidden', 'true');
-  });
+  link.addEventListener('click', () => setMobileMenuOpen(false));
 });
 
 // ---------- 2. Hero Portrait Stays Static After Entrance Animation ----------
