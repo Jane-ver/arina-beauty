@@ -2641,6 +2641,47 @@ button {
     font-size: 12.5px;
     border-radius: 7px;
   }
+
+  /* Tablet Freest expanding cards — prevent text clipping */
+  .perk-slide.is-active {
+    flex: 3.1;
+  }
+
+  .perk-slide__top {
+    padding: 12px;
+  }
+
+  .perk-slide__body {
+    left: 12px;
+    right: 12px;
+    bottom: 16px;
+  }
+
+  .perk-slide.is-active .perk-slide__body {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .perk-slide__body h3 {
+    font-size: 14px;
+    line-height: 1.15;
+  }
+
+  .perk-slide.is-active .perk-slide__body h3 {
+    font-size: 24px;
+  }
+
+  .perk-slide__body p {
+    width: auto;
+    max-width: 100%;
+    font-size: 13.5px;
+    line-height: 1.32;
+  }
+
+  .perk-slide.is-active .perk-slide__body p {
+    max-height: 140px;
+  }
 }
 
 @media (max-width: 768px) {
