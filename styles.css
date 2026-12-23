@@ -900,6 +900,10 @@ button {
   margin: 0;
 }
 
+.mob-br {
+  display: none;
+}
+
 .quote-section__author {
   display: inline-flex;
   align-items: center;
@@ -2641,6 +2645,10 @@ button {
 
   .quote-section__text p:first-child::after {
     content: ' ';
+  }
+
+  .mob-br {
+    display: inline;
   }
 
   /* Directions mobile */
