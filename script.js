@@ -148,6 +148,10 @@ function renderServices(catKey) {
       </div>
     </div>
   `).join('');
+
+  if (typeof applyTypographicOrphans === 'function') {
+    applyTypographicOrphans(priceListEl);
+  }
 }
 
 catTabs.forEach(tab => {
@@ -194,6 +198,18 @@ const WORKS_DATA = [
     title: 'Изгиб и питание ресниц',
     desc: 'Чистое разделение и ровная линия завитка от корня — взгляд выглядит свежим и отдохнувшим даже без капли косметики',
   },
+  {
+    before: 'assets/img/before_after/work6_before.jpg',
+    after: 'assets/img/before_after/work6_after.jpg',
+    title: 'Ламинирование ресниц и бровей',
+    desc: 'Мягкий завиток, насыщенный оттенок ресниц и аккуратная форма бровей — выразительный взгляд без ежедневного макияжа',
+  },
+  {
+    before: 'assets/img/before_after/work7_before.jpg',
+    after: 'assets/img/before_after/work7_after.jpg',
+    title: 'Лифтинг ресниц и архитектура бровей',
+    desc: 'Подчёркнутая естественная красота глаз и чёткий, но мягкий контур бровей под твой цветотип',
+  },
 ];
 
 let currentWork = 0;
@@ -230,8 +246,8 @@ function setWork(index) {
     baImgAfter.classList.remove('is-swapping');
   }, 160);
 
-  workTitleEl.textContent = w.title;
-  workDescEl.textContent = w.desc;
+  workTitleEl.textContent = fixOrphansText(w.title);
+  workDescEl.textContent = fixOrphansText(w.desc);
 
   workThumbsEl.querySelectorAll('.film-thumb').forEach((btn, i) => {
     btn.classList.toggle('is-active', i === currentWork);
@@ -381,3 +397,36 @@ document.addEventListener('keydown', e => {
     closePolicy();
   }
 });
+
+// ---------- 10. Typographic Non-Breaking Spaces (No Hanging Prepositions) ----------
+const ORPHAN_RE = /(^|[\s«(])(и|а|в|к|о|с|у|я|на|по|до|за|от|из|не|но|ни|же|бы|ли|ко|со|во|обо|для|при|без|под|над|про|или|как|что|это|где|все|уже|ещё|еще|ты|мы)\s+/gi;
+
+function fixOrphansText(str) {
+  if (!str) return str;
+  // Run twice to catch consecutive short words like "до и после" -> "до\u00A0и\u00A0после"
+  return str
+    .replace(ORPHAN_RE, '$1$2\u00A0')
+    .replace(ORPHAN_RE, '$1$2\u00A0')
+    .replace(/\s+—/g, '\u00A0—');
+}
+
+function applyTypographicOrphans(root = document.body) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      const parent = node.parentElement;
+      if (!parent) return NodeFilter.FILTER_REJECT;
+      const tag = parent.tagName;
+      if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'CODE') return NodeFilter.FILTER_REJECT;
+      return node.nodeValue && node.nodeValue.trim().length > 1
+        ? NodeFilter.FILTER_ACCEPT
+        : NodeFilter.FILTER_REJECT;
+    },
+  });
+  let node;
+  while ((node = walker.nextNode())) {
+    const fixed = fixOrphansText(node.nodeValue);
+    if (fixed !== node.nodeValue) node.nodeValue = fixed;
+  }
+}
+
+applyTypographicOrphans();
