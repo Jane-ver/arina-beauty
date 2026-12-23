@@ -62,22 +62,8 @@ mobileMenu?.querySelectorAll('a').forEach(link => {
   });
 });
 
-// ---------- 2. Hero Subtle Mouse Parallax (Desktop) ----------
-const heroCard = document.getElementById('heroCard');
-const heroMedia = document.getElementById('heroMedia');
-
-if (heroCard && heroMedia && window.matchMedia('(pointer: fine)').matches) {
-  heroCard.addEventListener('mousemove', (e) => {
-    const rect = heroCard.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5;
-    const y = (e.clientY - rect.top) / rect.height - 0.5;
-    heroMedia.style.transform = `translate3d(${x * -14}px, ${y * -10}px, 0)`;
-  });
-
-  heroCard.addEventListener('mouseleave', () => {
-    heroMedia.style.transform = 'translate3d(0, 0, 0)';
-  });
-}
+// ---------- 2. Hero Portrait Stays Static After Entrance Animation ----------
+// Mouse parallax disabled per design — floating vector ornaments animate independently via CSS.
 
 // ---------- 3. Scroll Reveal Animations ----------
 const revealObserver = new IntersectionObserver((entries) => {
