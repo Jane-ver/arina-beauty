@@ -2581,6 +2581,66 @@ button {
   .quote-section__text {
     max-width: 560px;
   }
+
+  /* Tablet promo banner (112:179) */
+  .promo-banner {
+    min-height: 423px;
+    aspect-ratio: 728 / 423;
+    border-radius: 20px;
+  }
+
+  .promo-banner__bg {
+    object-position: center;
+  }
+
+  .promo-banner__scrim {
+    opacity: 0;
+  }
+
+  .promo-banner__content {
+    padding: 36px 24px 36px 28px;
+    gap: 12px;
+    max-width: 58%;
+  }
+
+  .promo-banner__title {
+    font-size: clamp(36px, 5.4vw, 50px);
+  }
+
+  .promo-banner__script {
+    font-size: clamp(28px, 4vw, 36px);
+  }
+
+  .promo-divider span {
+    width: 100px;
+  }
+
+  .promo-banner__sub {
+    font-size: 13.5px;
+  }
+
+  .promo-perks {
+    gap: 16px;
+    padding: 4px 0 6px;
+  }
+
+  .promo-perk strong {
+    font-size: 11.5px;
+  }
+
+  .promo-perk span {
+    font-size: 10.5px;
+  }
+
+  .promo-perks__sep {
+    height: 26px;
+  }
+
+  .promo-banner__content .btn {
+    padding: 12px 22px;
+    font-size: 12.5px;
+    border-radius: 7px;
+  }
 }
 
 @media (max-width: 768px) {
