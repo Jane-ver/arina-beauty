@@ -2046,13 +2046,19 @@ button {
   position: absolute;
   inset: 0;
   z-index: 0;
+  overflow: hidden;
 }
 
 .contacts-section__bg img {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-46%);
+  width: 126%;
+  min-height: 100%;
+  height: auto;
+  max-width: none;
   object-fit: cover;
-  object-position: 10% 58%;
 }
 
 .contacts-section__inner {
@@ -2896,6 +2902,14 @@ button {
   .contacts-section {
     min-height: auto;
     padding: 24px 0;
+  }
+
+  .contacts-section__bg img {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: 100%;
+    object-position: center;
   }
 
   .contacts-card {
