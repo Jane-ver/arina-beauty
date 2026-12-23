@@ -2540,12 +2540,21 @@ button {
   }
 
   .hero-card__title {
-    font-size: clamp(26px, 3.3vw, 38px);
+    font-size: clamp(32px, 4.1vw, 46px);
   }
 
   .hero-card__subtitle {
     max-width: 340px;
     font-size: 14px;
+  }
+
+  .hero-card__btns {
+    flex-direction: column;
+    width: 250px;
+  }
+
+  .hero-card__btns .btn {
+    width: 100%;
   }
 
   .hero-card__media {
