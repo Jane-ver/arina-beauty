@@ -2149,13 +2149,15 @@ button {
   color: var(--ink-muted);
 }
 
-.footer__policy-btn {
+.footer__policy-btn,
+.footer__dev {
   font-size: 13px;
   color: var(--ink-muted);
   transition: color 0.2s ease;
 }
 
-.footer__policy-btn:hover {
+.footer__policy-btn:hover,
+.footer__dev:hover {
   color: var(--ink);
   text-decoration: underline;
 }
