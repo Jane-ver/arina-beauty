@@ -1011,6 +1011,8 @@ button {
 }
 
 .about-card {
+  position: relative;
+  overflow: hidden;
   display: grid;
   grid-template-columns: minmax(320px, 540px) 1fr;
   gap: clamp(32px, 5.2vw, 76px);
@@ -1018,6 +1020,28 @@ button {
   padding: 27px;
   border-radius: 40px;
   background: linear-gradient(24.1deg, #fadadc 24.44%, #fef0f1 76.67%);
+}
+
+.about-card__media,
+.about-card__content {
+  position: relative;
+  z-index: 1;
+}
+
+.about-ornament {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+  width: clamp(220px, 22vw, 320px);
+}
+
+.about-ornament svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
 .about-card__media {
@@ -2628,6 +2652,11 @@ button {
   .about-card {
     padding: 16px;
     border-radius: 26px;
+  }
+
+  .about-ornament {
+    width: 170px;
+    opacity: 0.55;
   }
 
   .about-card__media {
