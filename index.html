@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Marck+Script&family=Tenor+Sans&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261224g">
+  <link rel="stylesheet" href="styles.css?v=20261224h">
 </head>
 <body>
 
@@ -452,7 +452,10 @@
     <section class="promo-section" id="promo">
       <div class="container">
         <div class="promo-banner reveal">
-          <img src="assets/figma/promo_banner_v2.png" alt="Скидка 15% ко дню рождения" class="promo-banner__bg" loading="lazy">
+          <picture class="promo-banner__picture">
+            <source media="(max-width: 768px)" srcset="assets/figma/promo_banner_mobile.jpg">
+            <img src="assets/figma/promo_banner_v2.png" alt="Скидка 15% ко дню рождения" class="promo-banner__bg" loading="lazy">
+          </picture>
           <div class="promo-banner__scrim" aria-hidden="true"></div>
 
           <div class="promo-banner__content">
