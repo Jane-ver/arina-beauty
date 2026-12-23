@@ -190,6 +190,12 @@ renderServices('lashes');
 // ---------- 5. Portfolio Before & After Filmstrip Slider ----------
 const WORKS_DATA = [
   {
+    before: 'assets/img/before_after/work3_before.jpg',
+    after: 'assets/img/before_after/work3_after.jpg',
+    title: 'Ламинирование ресниц',
+    desc: 'Мягкий естественный завиток и стойкое окрашивание. Подчёркивает цвет глаз и отлично переносит умывание, море и спорт',
+  },
+  {
     before: 'assets/img/before_after/work2_before.jpg',
     after: 'assets/img/before_after/work2_after.jpg',
     title: 'Лифтинг ресниц',
@@ -206,12 +212,6 @@ const WORKS_DATA = [
     after: 'assets/img/before_after/work5_after.jpg',
     title: 'Лакшери-уход для ресниц',
     desc: 'Максимальный объём и глубокое питание волосков — ресницы выглядят плотными, яркими и при этом остаются абсолютно лёгкими',
-  },
-  {
-    before: 'assets/img/before_after/work3_before.jpg',
-    after: 'assets/img/before_after/work3_after.jpg',
-    title: 'Ламинирование ресниц',
-    desc: 'Мягкий естественный завиток и стойкое окрашивание. Подчёркивает цвет глаз и отлично переносит умывание, море и спорт',
   },
   {
     before: 'assets/img/before_after/work4_before.jpg',
