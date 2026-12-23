@@ -1,5 +1,8 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="334" height="260" viewBox="0 0 334 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Frame">
-<path id="Vector" d="M37.1111 222.857C102.056 167.143 176.278 102.143 278.333 37.1429M102.056 167.143C83.5 130 92.7778 92.8571 120.611 74.2857M157.722 120.714C185.556 116.071 222.667 130 241.222 157.857M204.111 83.5714C190.194 51.0714 199.472 27.8571 222.667 18.5714M83.5 185.714C120.611 195 148.444 208.929 167 232.143" stroke-width="1.2" stroke-linecap="round" stroke="#C48D90"/>
-</g>
+<svg width="280" height="380" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M-20 40C78 75 148 148 152 242C154 295 122 340 62 372" stroke="#D5868A" stroke-width="1.2" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M-20 88C62 115 118 175 116 254C115 298 90 336 42 365" stroke="#D5868A" stroke-width="0.95" stroke-opacity="0.28" stroke-linecap="round"/>
+  <path d="M152 204C160 192 162 178 152 168C142 178 144 192 152 204Z" fill="#FEEFF0" stroke="#D5868A" stroke-width="1.15" stroke-opacity="0.65"/>
+  <path d="M196 124C197.4 131.5 202.5 136.6 210 138C202.5 139.4 197.4 144.5 196 152C194.6 144.5 189.5 139.4 182 138C189.5 136.6 194.6 131.5 196 124Z" fill="#D5868A" fill-opacity="0.58"/>
+  <path d="M124 294C124.8 298.5 127.8 301.5 132 302.3C127.8 303.1 124.8 306.1 124 310.6C123.2 306.1 120.2 303.1 116 302.3C120.2 301.5 123.2 298.5 124 294Z" fill="#B56B71" fill-opacity="0.48"/>
+  <circle cx="98" cy="112" r="2.2" fill="#D5868A" fill-opacity="0.42"/>
 </svg>

@@ -1,5 +1,8 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="334" height="260" viewBox="0 0 334 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Frame">
-<path id="Vector" d="M37.1111 222.857C102.056 167.143 176.278 102.143 278.333 37.1429M102.056 167.143C83.5 130 92.7778 92.8571 120.611 74.2857M157.722 120.714C185.556 116.071 222.667 130 241.222 157.857M204.111 83.5714C190.194 51.0714 199.472 27.8571 222.667 18.5714M83.5 185.714C120.611 195 148.444 208.929 167 232.143" stroke-width="1.2" stroke-linecap="round" stroke="#C48D90"/>
-</g>
+<svg width="280" height="380" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M300 340C202 305 132 232 128 138C126 85 158 40 218 8" stroke="#D5868A" stroke-width="1.2" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M300 292C218 265 162 205 164 126C165 82 190 44 238 15" stroke="#D5868A" stroke-width="0.95" stroke-opacity="0.28" stroke-linecap="round"/>
+  <path d="M128 176C120 188 118 202 128 212C138 202 136 188 128 176Z" fill="#FEEFF0" stroke="#D5868A" stroke-width="1.15" stroke-opacity="0.65"/>
+  <path d="M84 228C85.4 235.5 90.5 240.6 98 242C90.5 243.4 85.4 248.5 84 256C82.6 248.5 77.5 243.4 70 242C77.5 240.6 82.6 235.5 84 228Z" fill="#D5868A" fill-opacity="0.58"/>
+  <path d="M156 69C156.8 73.5 159.8 76.5 164 77.3C159.8 78.1 156.8 81.1 156 85.6C155.2 81.1 152.2 78.1 148 77.3C152.2 76.5 155.2 73.5 156 69Z" fill="#B56B71" fill-opacity="0.48"/>
+  <circle cx="182" cy="268" r="2.2" fill="#D5868A" fill-opacity="0.42"/>
 </svg>

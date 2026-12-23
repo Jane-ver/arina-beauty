@@ -760,33 +760,32 @@ button {
 
 .quote-branch {
   position: absolute;
+  top: 50%;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.9;
+  opacity: 0.95;
 }
 
 .quote-branch--left {
-  left: -80px;
-  top: 110px;
-  transform: rotate(63.55deg);
+  left: 0;
+  transform: translateY(-50%);
   animation: branchSwayLeft 8s ease-in-out infinite alternate;
 }
 
 .quote-branch--right {
-  right: -70px;
-  top: 52px;
-  transform: rotate(167.38deg);
+  right: 0;
+  transform: translateY(-50%);
   animation: branchSwayRight 9s ease-in-out infinite alternate;
 }
 
 @keyframes branchSwayLeft {
-  from { transform: rotate(62deg) translateY(0); }
-  to { transform: rotate(65deg) translateY(-8px); }
+  from { transform: translateY(-50%) translateX(0); }
+  to { transform: translateY(-52%) translateX(6px); }
 }
 
 @keyframes branchSwayRight {
-  from { transform: rotate(166deg) translateY(0); }
-  to { transform: rotate(169deg) translateY(8px); }
+  from { transform: translateY(-50%) translateX(0); }
+  to { transform: translateY(-48%) translateX(-6px); }
 }
 
 .quote-section__inner {
@@ -2431,12 +2430,16 @@ button {
   }
 
   .quote-branch {
-    opacity: 0.35;
-    transform: scale(0.55);
+    opacity: 0.45;
   }
 
-  .quote-branch--left { left: -140px; top: 10px; }
-  .quote-branch--right { right: -140px; top: 10px; }
+  .quote-branch img {
+    width: 140px;
+    height: auto;
+  }
+
+  .quote-branch--left { left: -24px; }
+  .quote-branch--right { right: -24px; }
 
   .quote-section__text {
     font-size: 22px;
