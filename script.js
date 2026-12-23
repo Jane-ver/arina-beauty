@@ -243,25 +243,51 @@ function renderThumbs() {
   });
 }
 
+// Preload all Before & After images so both halves swap simultaneously with zero delay
+WORKS_DATA.forEach(w => {
+  const preB = new Image(); preB.src = w.before;
+  const preA = new Image(); preA.src = w.after;
+});
+
+function loadImgReady(src) {
+  return new Promise(resolve => {
+    const img = new Image();
+    img.onload = () => resolve();
+    img.onerror = () => resolve();
+    img.src = src;
+    if (img.complete) resolve();
+  });
+}
+
+let swapToken = 0;
+
 function setWork(index) {
   currentWork = (index + WORKS_DATA.length) % WORKS_DATA.length;
   const w = WORKS_DATA[currentWork];
+  const token = ++swapToken;
 
   baImgBefore.classList.add('is-swapping');
   baImgAfter.classList.add('is-swapping');
-
-  setTimeout(() => {
-    baImgBefore.src = w.before;
-    baImgAfter.src = w.after;
-    baImgBefore.classList.remove('is-swapping');
-    baImgAfter.classList.remove('is-swapping');
-  }, 160);
 
   workTitleEl.textContent = fixOrphansText(w.title);
   workDescEl.textContent = fixOrphansText(w.desc);
 
   workThumbsEl.querySelectorAll('.film-thumb').forEach((btn, i) => {
     btn.classList.toggle('is-active', i === currentWork);
+  });
+
+  Promise.all([
+    loadImgReady(w.before),
+    loadImgReady(w.after),
+    new Promise(r => setTimeout(r, 160)),
+  ]).then(() => {
+    if (token !== swapToken) return;
+    baImgBefore.src = w.before;
+    baImgAfter.src = w.after;
+    requestAnimationFrame(() => {
+      baImgBefore.classList.remove('is-swapping');
+      baImgAfter.classList.remove('is-swapping');
+    });
   });
 }
 
