@@ -1333,6 +1333,10 @@ button {
   transform: rotate(-45deg);
 }
 
+.uz-banner[hidden] {
+  display: none;
+}
+
 .uz-banner {
   margin-top: 8px;
   display: inline-flex;

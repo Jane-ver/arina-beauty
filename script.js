@@ -131,6 +131,7 @@ const priceListEl = document.getElementById('priceList');
 const servicesCatTitle = document.getElementById('servicesCatTitle');
 const servicesCatNote = document.getElementById('servicesCatNote');
 const servicesCatImg = document.getElementById('servicesCatImg');
+const uzBanner = document.getElementById('uzBanner');
 const catTabs = document.querySelectorAll('.cat-tab');
 
 function renderServices(catKey) {
@@ -145,6 +146,7 @@ function renderServices(catKey) {
 
   servicesCatTitle.textContent = data.title;
   servicesCatNote.textContent = data.note;
+  if (uzBanner) uzBanner.hidden = catKey !== 'cosmo';
 
   if (servicesCatImg && !servicesCatImg.getAttribute('src')?.endsWith(data.img)) {
     servicesCatImg.classList.add('is-swapping');
