@@ -1319,9 +1319,17 @@ button {
   transition: transform 0.28s var(--ease-out), background-color 0.25s ease;
 }
 
+.price-row__go img {
+  transition: transform 0.3s var(--ease-out);
+}
+
 .price-row:hover .price-row__go {
   background: var(--bg-tab-active);
   transform: translateX(3px);
+}
+
+.price-row:hover .price-row__go img {
+  transform: rotate(-45deg);
 }
 
 .uz-banner {
