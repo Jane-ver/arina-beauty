@@ -2559,8 +2559,17 @@ button {
   }
 
   .hero-ornaments {
-    right: -8%;
-    width: 56%;
+    right: -1%;
+    top: -10px;
+    width: 55%;
+  }
+
+  .hero-ornaments svg path {
+    stroke-width: 1.9;
+  }
+
+  .hero-ornaments--front {
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.72));
   }
 
   .quote-branch svg {
